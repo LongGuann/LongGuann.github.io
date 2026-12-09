@@ -1,0 +1,9 @@
+/public/
+/.preview/
+/.build-*/
+.DS_Store
+/reports/
+/.cache/
+__pycache__/
+/blog
+/bin/
