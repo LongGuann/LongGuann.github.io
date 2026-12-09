@@ -33,4 +33,4 @@ if systemctl --user is-active --quiet blog-preview.service 2>/dev/null; then
   systemctl --user restart blog-preview.service
 fi
 
-echo "Done! GitHub Actions will now deploy to https://longguann.github.io"
+echo "Done! GitHub Actions will now deploy to https://blog.longuan.top"

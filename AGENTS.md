@@ -18,4 +18,4 @@
 
 ## 推送与部署
 
-执行 `./scripts/sync.sh "提交说明"` 或推送到 `main` 会触发 GitHub Actions（`.github/workflows/pages.yml`）：运行测试、构建静态站点并部署到 GitHub Pages（`https://longguann.github.io`）。
+执行 `./scripts/sync.sh "提交说明"` 或推送到 `main` 会触发 GitHub Actions（`.github/workflows/pages.yml`）：运行测试、构建静态站点并部署到 GitHub Pages（`https://blog.longuan.top`）。
